@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtualenv / pyenv
+.venv/
+.env/
+. python-version
+
+# Dane lokalne
+practice.csv
+
+# System
+.DS_Store
