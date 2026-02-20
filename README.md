@@ -13,8 +13,8 @@
 
 ## Instalacja
 ```bash
-git clone git@github.com:pkorzec/fitness-tracker.git
-cd fitness-tracker
+git clone git@github.com:pkorzec/fitness.git
+cd fitness
 
 # utwórz env
 pyenv install 3.12.1
